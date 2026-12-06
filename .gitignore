@@ -1,0 +1,25 @@
+
+# Maven generated files
+target/
+
+# Compiled output
+build/
+out/
+*.class
+
+# Generated source lists
+sources.txt
+
+# Runtime backup data
+backups/*
+!backups/.gitkeep
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+# Local dependency JARs (managed by Maven)
+lib/
